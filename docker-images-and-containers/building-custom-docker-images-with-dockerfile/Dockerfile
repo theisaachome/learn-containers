@@ -1,4 +1,4 @@
-FROM node
+FROM node:12
 LABEL authors="isaac"
 # Create working directory
 WORKDIR /app
